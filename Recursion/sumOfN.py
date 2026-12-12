@@ -4,8 +4,7 @@ def function(n,i=1,sum=0):
     if(i>n):
         print(sum)
         return 
-    sum=sum+i
-    function(n,i+1,sum)
+    function(n,i+1,sum+i)
 
 n = int(input("Enter n: "))
 function(n)

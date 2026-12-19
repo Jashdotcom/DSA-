@@ -1,6 +1,9 @@
+#Print frequencies of numbers in an array without using map()
 n = int(input("Enter number of elements: "))
 
-arr = list(map(int, input("Enter numbers: ").split()))
+arr = [0] * n
+for i in range(n):
+    arr[i] = int(input("Enter element: "))
 
 freq = {}
 

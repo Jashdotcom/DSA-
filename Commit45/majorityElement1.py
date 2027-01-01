@@ -14,8 +14,9 @@ def majorityElement(nums):
     for num in nums:
         if(num==el):
             act_count+=1
-        
-    return el
+
+    if act_count>len(nums)/2:
+        return el
 
 nums=[7, 0, 0, 1, 7, 7, 2, 7, 7]
 print(majorityElement(nums))
